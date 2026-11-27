@@ -1,0 +1,368 @@
+[
+ {
+  "title": "Notre Société",
+  "path": "societe",
+  "children": [
+   {
+    "title": "Accueil",
+    "path": "",
+    "children": []
+   },
+   {
+    "title": "Présentation",
+    "path": "societe/presentation",
+    "children": []
+   },
+   {
+    "title": "Nos valeurs",
+    "path": "societe/nos-valeurs",
+    "children": []
+   },
+   {
+    "title": "Mécénat",
+    "path": "societe/mecenat",
+    "children": []
+   },
+   {
+    "title": "Informations pratiques",
+    "path": "societe/informatique-pratique",
+    "children": []
+   },
+   {
+    "title": "Toutes nos conditions générales",
+    "path": "societe/conditions-generales",
+    "children": [
+     {
+      "title": "Vente de matériel",
+      "path": "societe/conditions-generales/conditions-generales-de-vente",
+      "children": []
+     },
+     {
+      "title": "Prestations",
+      "path": "societe/conditions-generales/condition-generales-de-prestations",
+      "children": []
+     },
+     {
+      "title": "Annexe à la commande de prestations de service hors contrat personnalisé",
+      "path": "societe/conditions-generales/annexe-a-la-commande-de-prestations-de-service-hors-contrat-personnalise",
+      "children": []
+     },
+     {
+      "title": "Hébergement",
+      "path": "societe/conditions-generales/condition-generales-d-hebergement",
+      "children": []
+     },
+     {
+      "title": "Conditions particulières - vente sur le site cogidis",
+      "path": "societe/conditions-generales/conditions-particulieres-vente-sur-le-site-cogidis",
+      "children": []
+     },
+     {
+      "title": "Conditions particulières - Prestations Web",
+      "path": "societe/conditions-generales/conditions-particulieres-prestations-web",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Mentions légales",
+    "path": "societe/mentions-legales",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Services",
+  "path": "services",
+  "children": [
+   {
+    "title": "Réseau",
+    "path": "services/reseau",
+    "children": [
+     {
+      "title": "Administration système et réseau",
+      "path": "services/reseau/administration-systemes-et-reseaux",
+      "children": []
+     },
+     {
+      "title": "Architecture système et réseau",
+      "path": "services/reseau/architectures-systemes-et-reseaux",
+      "children": []
+     },
+     {
+      "title": "Réseaux locaux",
+      "path": "services/reseau/reseaux-locaux",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Services Internet",
+    "path": "services/services-internet",
+    "children": [
+     {
+      "title": "Accès internet",
+      "path": "services/services-internet/acces-internet",
+      "children": []
+     },
+     {
+      "title": "Voix sur IP",
+      "path": "services/services-internet/voix-sur-ip",
+      "children": []
+     },
+     {
+      "title": "Hébergement internet",
+      "path": "services/services-internet/hebergement-internet",
+      "children": []
+     },
+     {
+      "title": "Sauvegarde des données",
+      "path": "services/services-internet/sauvegarde-des-donnees",
+      "children": []
+     },
+     {
+      "title": "Conception de sites web et intranets",
+      "path": "services/services-internet/conception-de-sites-web-et-intranets",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Informatique verte",
+    "path": "services/informatique-verte",
+    "children": []
+   },
+   {
+    "title": "Formations",
+    "path": "services/formations",
+    "children": []
+   },
+   {
+    "title": "Récupération de données",
+    "path": "services/recuperation-de-donnees",
+    "children": []
+   },
+   {
+    "title": "Sécurité informatique",
+    "path": "services/securite-informatique",
+    "children": []
+   },
+   {
+    "title": "Télétravail",
+    "path": "services/travail-a-distance",
+    "children": []
+   },
+   {
+    "title": "Téléphonie",
+    "path": "services/telephonie",
+    "children": []
+   },
+   {
+    "title": "Réalisations",
+    "path": "services/realisations",
+    "children": []
+   },
+   {
+    "title": "Autres services",
+    "path": "services/autres-services",
+    "children": [
+     {
+      "title": "Etudes personnalisées",
+      "path": "services/autres-services/etudes-personnalisees",
+      "children": []
+     },
+     {
+      "title": "Rédaction de documents techniques",
+      "path": "services/autres-services/redaction-de-documents-techniques",
+      "children": []
+     },
+     {
+      "title": "Réductions de coût",
+      "path": "services/autres-services/reductions-de-cout",
+      "children": []
+     },
+     {
+      "title": "Développement",
+      "path": "services/autres-services/developpement",
+      "children": []
+     },
+     {
+      "title": "Automatisation de tâches",
+      "path": "services/autres-services/automatisation-de-taches",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Maintenance et dépannage",
+    "path": "services/maintenance-et-depannage",
+    "children": []
+   },
+   {
+    "title": "RGPD (Règlement Général sur la  Protection des Données)",
+    "path": "services/rgpd",
+    "children": []
+   },
+   {
+    "title": "Vidéo IP",
+    "path": "services/video-ip",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Produits",
+  "path": "produits",
+  "children": [
+   {
+    "title": "Arrivage de consommables d'imprimantes",
+    "path": "produits/consommables-en-arrivages",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Partenaires",
+  "path": "partenaires",
+  "children": [
+   {
+    "title": "Alliance du Numérique",
+    "path": "partenaires/alliance-du-numerique",
+    "children": []
+   },
+   {
+    "title": "Céleste",
+    "path": "partenaires/celeste",
+    "children": []
+   },
+   {
+    "title": "Cybermalveillance.gouv.fr",
+    "path": "partenaires/cybermalveillance-gouv-fr",
+    "children": []
+   },
+   {
+    "title": "Epson",
+    "path": "partenaires/epson",
+    "children": []
+   },
+   {
+    "title": "Keyyo",
+    "path": "partenaires/keyyo",
+    "children": []
+   },
+   {
+    "title": "MailInBlack",
+    "path": "partenaires/mailinblack",
+    "children": []
+   },
+   {
+    "title": "Synology",
+    "path": "partenaires/synology",
+    "children": []
+   },
+   {
+    "title": "Telecom Object",
+    "path": "partenaires/telecom-object",
+    "children": []
+   },
+   {
+    "title": "Terra computers",
+    "path": "partenaires/terra-computers",
+    "children": []
+   },
+   {
+    "title": "Videos partenaires",
+    "path": "partenaires/videos-partenaires",
+    "children": []
+   },
+   {
+    "title": "Autres partenaires",
+    "path": "partenaires/partenaires-divers",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Commander",
+  "path": "commander",
+  "children": [
+   {
+    "title": "Commande de prestations (au temps passé)",
+    "path": "commander/commande-de-prestations",
+    "children": []
+   },
+   {
+    "title": "Commande de prestations (forfaits)",
+    "url": "http://www.cogidis.com/formulaire-forfaits",
+    "children": []
+   },
+   {
+    "title": "CogiShop",
+    "path": "commander/cogishop",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Plaquettes",
+  "path": "plaquettes",
+  "children": []
+ },
+ {
+  "title": "Tarifs",
+  "path": "tarifs",
+  "children": [
+   {
+    "title": "Data 4G et 5G, FTTH",
+    "path": "tarifs/data-4g-5g-ftth",
+    "children": []
+   },
+   {
+    "title": "Hébergement",
+    "path": "tarifs/hebergement",
+    "children": []
+   },
+   {
+    "title": "Maintenance semi-automatisée",
+    "path": "tarifs/maintenance-semi-automatisee",
+    "children": []
+   },
+   {
+    "title": "Prestations",
+    "path": "tarifs/prestations",
+    "children": []
+   },
+   {
+    "title": "Sauvegardes",
+    "path": "tarifs/sauvegardes",
+    "children": []
+   },
+   {
+    "title": "Services à la personne",
+    "path": "tarifs/services-a-la-personne",
+    "children": []
+   },
+   {
+    "title": "Microsoft 365",
+    "path": "tarifs/microsoft-365",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Contact",
+  "path": "contact",
+  "children": [
+   {
+    "title": "Plan d'accès",
+    "path": "contact/plan-d-acces",
+    "children": []
+   },
+   {
+    "title": "Formulaire de contact",
+    "path": "contact/formulaire-de-contact",
+    "children": []
+   }
+  ]
+ }
+]

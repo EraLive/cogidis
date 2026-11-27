@@ -1,0 +1,26 @@
+# Cogidis — URL propres sans extension (Apache + mod_rewrite)
+Options -MultiViews -Indexes
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Dossiers internes non accessibles depuis le web
+  RewriteRule ^(pages|includes|data|build)(/|$) - [F,L]
+
+  # Fichiers existants (css, js, images…) servis tels quels
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule \.(css|js|png|jpe?g|gif|svg|webp|ico|pdf|mp4|woff2?)$ - [L]
+
+  # Tout le reste passe par index.php
+  RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+</IfModule>

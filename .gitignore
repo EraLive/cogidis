@@ -1,0 +1,6 @@
+# Windows / éditeurs
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
+__pycache__/
